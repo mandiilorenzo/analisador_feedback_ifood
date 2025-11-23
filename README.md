@@ -31,7 +31,8 @@ Certifique-se de ter o Python instalado em sua máquina.
 ### Passo a Passo
 1. Clone o repositório e entre na pasta do projeto:
 ```bash
-git clone [https://github.com/seu-usuario/analisador-sentimentos.git](https://github.com/mandiilorenzo/analisador-sentimentos.git)
+git clone https://github.com/mandiilorenzo/analisador_feedback_ifood.git
+
 cd analisador-sentimentos
 ```
 
